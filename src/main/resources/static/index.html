@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimGuard · 进入费用工作台</title>
+<style>
+*{box-sizing:border-box}body{min-height:100vh;margin:0;display:grid;place-items:center;background:radial-gradient(circle at 85% 0%,#d9e8ff,transparent 52%),#f1f5fb;color:#172d50;font:16px/1.8 "Microsoft YaHei",sans-serif}main{width:min(90vw,650px);padding:clamp(23px,5vw,52px);background:white;border-radius:22px;box-shadow:0 18px 60px #19345a14}strong{color:#255dd5;font-size:21px}h1{line-height:1.3;font-size:30px}nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}a{color:white;background:#245cdb;border-radius:10px;padding:11px 23px;text-decoration:none;font-weight:bold}a+a{color:#244d8a;background:#eaf1ff}p{color:#516681}small{display:block;margin-top:22px;color:#62768e}
+</style>
+<main><strong>ClaimGuard</strong><h1>报销与审批工作台</h1>
+<p>请先双击项目根目录中的 <b>启动报销工作台.cmd</b>。服务就绪后，此页会自动进入工作台。</p>
+<nav><a href="http://127.0.0.1:5173/#employee">员工报销　↗</a><a href="http://127.0.0.1:5173/#finance">财务审核　↗</a></nav>
+<small>本机演示 · 127.0.0.1:5173　　切换身份前请先退出登录。</small></main>
+<script>
+const probe=new Image()
+probe.onload=()=>location.replace('http://127.0.0.1:5173/#finance')
+probe.onerror=()=>setTimeout(check,3000)
+function check(){probe.src='http://127.0.0.1:5173/mark.svg?t='+Date.now()}
+check()
+</script></html>

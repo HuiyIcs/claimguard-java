@@ -1,0 +1,17 @@
+{
+  "stage" : "rules_only_offline_baseline",
+  "dataset" : "src/test/resources/data/sample_claims.jsonl",
+  "history_dataset" : "src/test/resources/data/history_claims.jsonl",
+  "total_claims" : 29,
+  "route_correct" : 29,
+  "route_accuracy" : 1.0,
+  "issue_set_correct" : 29,
+  "issue_set_accuracy" : 1.0,
+  "issue_true_positive" : 21,
+  "issue_false_positive" : 0,
+  "issue_false_negative" : 0,
+  "issue_precision" : 1.0,
+  "issue_recall" : 1.0,
+  "issue_f1" : 1.0,
+  "notes" : "Deterministic rule baseline only; no live LLM API call."
+}

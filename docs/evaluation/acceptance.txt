@@ -1,0 +1,81 @@
+ClaimGuard | 2026-12-30 | All business data synthetic. Desktop MySQL and isolated H2 test runs.
+----- finish-test.log -----
+[INFO] Tests run: 141, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-30T21:34:56+08:00
+----- finish-package.log -----
+[INFO] Tests run: 141, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-30T21:35:35+08:00
+----- finish-ui.log -----
+
+> build
+> vue-tsc --noEmit && vite build --mode demo
+
+vite v6.4.6 building for demo...
+transforming...
+✓ 3709 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                         0.49 kB │ gzip:   0.34 kB
+dist/assets/index-C4rT_QVf.css         80.46 kB │ gzip:  14.89 kB
+dist/assets/index-DG4ywvm4.js         309.90 kB │ gzip: 109.52 kB
+dist/assets/ExpenseChart-3tv9BF63.js  348.15 kB │ gzip: 119.94 kB
+✓ built in 11.09s
+----- finish-accept-final.log -----
+PASS employee withdrawal, correction, resubmit, 3 messages, read receipt, desktop and 390px
+PASS isolated model HTTP error, one retry, second failure to human, approval, audit 7/7
+PASS disabled account denied, administrator coverage and prefill, replacement manager, director handoff, final approval
+----- finish-pair.log -----
+PASS finance denied admin coverage HTTP 403, admin allowed
+PASS MySQL withdraw, resubmit, withdraw, 4 notices, read receipt and queue removal
+EDIT-26123004 verified 4
+SEM-26123004 {"route":"human_review","model":"human_review","reason":"模型与规则均要求人工复核；模型说明：明细01的业务用途描述为'仅供北京办公室使用'，但消费描述中明确指出'全部配发至广州办公室'，存在实际使用单位与描述不符的情况，违反POL-GEN-001中关于报销必须与公司经营、业务活动直接相关的要求，且用途与实际配发单位矛盾，构成业务目的矛盾。","policies":["POL-GEN-001","POL-RCPT-001"],"codes":["recipient_scope_mismatch","purpose_conflict"]}
+SEM-26123004 verified 2
+MATCH-26123004 {"route":"auto_approve","model":"auto_approve","reason":"模型高置信度确认自动通过，且规则均通过","policies":["POL-GEN-001","POL-RCPT-001"],"codes":[]}
+MATCH-26123004 verified 2
+BILL-26123004 {"route":"needs_info","model":"needs_info","reason":"模型与规则均认为需要补充材料","policies":["POL-RCPT-001"],"codes":["missing_receipt"]}
+BILL-26123004 verified 2
+PASS mobile notices search, latest status and edit entry
+----- finish-view.log -----
+PASS finance denied admin coverage HTTP 403, admin allowed
+EDIT-26123004 verified 4
+SEM-26123004 verified 2
+MATCH-26123004 verified 2
+BILL-26123004 verified 2
+PASS mobile notices search, latest status and edit entry
+----- finish-model.log -----
+RACE-26123003 during received 0 reviewing true
+second request 409 review_in_progress
+first request auto_approved 1 reviewing false model auto_approve
+audit {"claim_id":"RACE-26123003","ok":true,"checked_events":2,"errors":[]} global chat requests observed during run 3 [ 'qwen3:4b-instruct-2507-q4_K_M' ]
+PASS two finance sessions, one route, UI progress and refresh
+----- finish-nav.log -----
+PASS page 2, browser back, forward, drawer back
+PASS receipt preview, reload, Escape, query and filter
+PASS page back and logout
+PASS cancel, dirty guard and restore
+PASS mobile
+----- finish-materials.log -----
+MAT-261230-03 {"comment":"请核对培训物料采购的原始票据，补填明细 01 的票号。","requirements":["明细 01 · 填写发票或收据编号，并核对原始票据。"],"materials":[{"item_id":"01","field":"receipt_id","source":"rule","message":"明细 01 · 填写发票或收据编号，并核对原始票据。"}]}
+PASS 390px, focus 01:receipt_id, filled
+----- finish-operations.log -----
+PASS accounts
+PASS monitor
+1　住宿费用标准　POL-HOTEL-001
+PASS hybrid
+----- finish-duplicate.log -----
+PASS comparison, image, desktop and mobile, refresh: DUP-7978985 CG-261230-77C68864
+----- finish-preview.log -----
+PASS employee
+PASS finance
+----- finish-mysql.log -----
+Earlier run, prior to adding the named-recipient check. Retained to document the false negative.
+PASS finance denied admin coverage HTTP 403, admin allowed
+PASS MySQL withdraw, resubmit, withdraw, 4 notices, read receipt and queue removal
+EDIT-261230 verified 4
+SEM-261230 {"route":"auto_approve","model":"auto_approve","reason":"模型高置信度确认自动通过，且规则均通过","policies":["POL-GEN-001","POL-RCPT-001","POL-SAFE-001"],"codes":[]}
+SEM-261230 verified 2
+BILL-261230 {"route":"needs_info","model":"needs_info","reason":"模型与规则均认为需要补充材料","policies":["POL-RCPT-001"],"codes":["missing_receipt"]}
+BILL-261230 verified 2
+PASS mobile notices search, latest status and edit entry

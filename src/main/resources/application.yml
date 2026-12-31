@@ -1,0 +1,45 @@
+spring:
+  data:
+    redis:
+      repositories:
+        enabled: false
+      connect-timeout: 2s
+      timeout: 3s
+  web:
+    resources:
+      add-mappings: false
+  application:
+    name: claimguard
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+  datasource:
+    url: ${CLAIMGUARD_DB_URL:jdbc:mysql://localhost:3306/claimguard?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${CLAIMGUARD_DB_USER:root}
+    password: ${CLAIMGUARD_DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  ai:
+    dashscope:
+      api-key: ${AI_DASHSCOPE_API_KEY:}
+server:
+  port: ${SERVER_PORT:8080}
+
+management:
+  endpoints:
+    data:
+    redis:
+      repositories:
+        enabled: false
+      connect-timeout: 2s
+      timeout: 3s
+  web:
+      exposure:
+        include: health,info,metrics
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+
+claimguard:
+  review-lease-seconds: ${CLAIMGUARD_REVIEW_LEASE_SECONDS:300}
+  agent:
+    enabled: ${CLAIMGUARD_AGENT_ENABLED:true}

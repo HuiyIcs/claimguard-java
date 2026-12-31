@@ -1,0 +1,33 @@
+{
+  "live_requested" : true,
+  "datasets" : {
+    "CLM" : {
+      "total" : 29,
+      "rule_correct" : 29,
+      "final_correct" : 22,
+      "issue_set_correct" : 10,
+      "added_correct" : 0,
+      "lost_correct" : 7,
+      "parser_attempts" : 27,
+      "parser_failures" : 0,
+      "skipped_hard_reject" : 2,
+      "missing_parser" : 0,
+      "model_risk_hits" : 0,
+      "false_alerts" : 0
+    },
+    "SEM" : {
+      "total" : 24,
+      "rule_correct" : 12,
+      "final_correct" : 20,
+      "issue_set_correct" : 13,
+      "added_correct" : 9,
+      "lost_correct" : 1,
+      "parser_attempts" : 24,
+      "parser_failures" : 0,
+      "skipped_hard_reject" : 0,
+      "missing_parser" : 0,
+      "model_risk_hits" : 2,
+      "false_alerts" : 1
+    }
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE cg_claim ADD COLUMN review_token VARCHAR(36) NULL;
+ALTER TABLE cg_claim ADD COLUMN review_until TIMESTAMP(6) NULL;

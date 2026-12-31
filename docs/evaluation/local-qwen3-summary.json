@@ -1,0 +1,38 @@
+{
+  "CLM": {
+    "n": 29,
+    "route_correct": 22,
+    "extra_human": 7,
+    "risk_routed": 13,
+    "exact_positive": 0,
+    "covered_positive": 0,
+    "false_positive": 2
+  },
+  "SEM": {
+    "n": 24,
+    "route_correct": 20,
+    "extra_human": 1,
+    "risk_routed": 9,
+    "exact_positive": 2,
+    "covered_positive": 6,
+    "false_positive": 1
+  },
+  "local": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "digest": "0edcdef34593",
+    "parser": {
+      "ok": 51
+    },
+    "ms_median": 4426,
+    "ms_mean": 4648,
+    "ms_p95": 5899,
+    "observed_calls": 106,
+    "prompt_tokens": 177440,
+    "completion_tokens": 15024,
+    "tool_rows": {
+      "getClaim": 51,
+      "calculateTotals": 51,
+      "searchPolicy": 51
+    }
+  }
+}

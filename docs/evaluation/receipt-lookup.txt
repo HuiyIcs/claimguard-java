@@ -1,0 +1,31 @@
+MySQL 8.0.46 / transactional synthetic data / statement counts only
+
+BEFORE - ClaimService.historyClaims
+RECEIPT_LOOKUP history=1 queries=2 rows=1
+RECEIPT_LOOKUP history=1000 queries=1001 rows=1000
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-30T16:38:48+08:00
+
+AFTER - ClaimService.matchingReceiptUses
+RECEIPT_LOOKUP history=1 queries=1 rows=1
+RECEIPT_LOOKUP history=1000 queries=1 rows=1
+RECEIPT_PLAN [{id=1, select_type=SIMPLE, table=i, partitions=null, type=range, possible_keys=uk_cg_item_claim_item,idx_cg_item_receipt_claim, key=idx_cg_item_receipt_claim, key_len=773, ref=null, rows=2, filtered=100.0, Extra=Using where; Using index}, {id=1, select_type=SIMPLE, table=c, partitions=null, type=eq_ref, possible_keys=uk_cg_claim_claim_id, key=uk_cg_claim_claim_id, key_len=258, ref=claimguard_eval_rcpt2612301636.i.claim_id, rows=1, filtered=50.0, Extra=Using where}]
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-30T16:52:22+08:00
+
+Full Maven test (H2)
+RECEIPT_LOOKUP history=1 queries=1 rows=1
+RECEIPT_LOOKUP history=1000 queries=1 rows=1
+[INFO] Tests run: 101, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-30T16:50:11+08:00
+Full Maven package (H2)
+RECEIPT_LOOKUP history=1 queries=1 rows=1
+RECEIPT_LOOKUP history=1000 queries=1 rows=1
+[INFO] Tests run: 101, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-30T16:50:46+08:00
+Browser
+PASS comparison, image, desktop and mobile, refresh: DUP-7978985 CG-261230-77C68864
